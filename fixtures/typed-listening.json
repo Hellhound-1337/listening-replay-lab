@@ -1,0 +1,294 @@
+{
+  "posts": [
+    {
+      "source": "fixture-forum",
+      "id": "ev-0001",
+      "event": "2037-05-11T12:04:00Z",
+      "received": "2037-05-11T12:04:00Z",
+      "topic": "shipping",
+      "sentiment": "negative"
+    },
+    {
+      "source": "fixture-forum",
+      "id": "ev-0002",
+      "event": "2037-05-11T12:06:00Z",
+      "received": "2037-05-11T12:06:00Z",
+      "topic": "quality",
+      "sentiment": "positive"
+    },
+    {
+      "source": "fixture-forum",
+      "id": "ev-0003",
+      "event": "2037-05-11T12:08:00Z",
+      "received": "2037-05-11T12:08:00Z",
+      "topic": "unknown",
+      "sentiment": "unknown"
+    },
+    {
+      "source": "fixture-forum",
+      "id": "ev-0004",
+      "event": "2037-05-11T12:14:00Z",
+      "received": "2037-05-11T12:14:00Z",
+      "topic": "shipping",
+      "sentiment": "positive"
+    },
+    {
+      "source": "fixture-forum",
+      "id": "ev-0005",
+      "event": "2037-05-11T12:15:00Z",
+      "received": "2037-05-11T12:15:00Z",
+      "topic": "shipping",
+      "sentiment": "positive"
+    },
+    {
+      "source": "fixture-forum",
+      "id": "ev-0006",
+      "event": "2037-05-11T12:16:00Z",
+      "received": "2037-05-11T12:16:00Z",
+      "topic": "quality",
+      "sentiment": "negative"
+    },
+    {
+      "source": "fixture-forum",
+      "id": "ev-0007",
+      "event": "2037-05-11T12:18:00Z",
+      "received": "2037-05-11T12:21:00Z",
+      "topic": "pricing",
+      "sentiment": "mixed"
+    },
+    {
+      "source": "fixture-forum",
+      "id": "ev-0006",
+      "event": "2037-05-11T12:16:00Z",
+      "received": "2037-05-11T12:21:00Z",
+      "topic": "shipping",
+      "sentiment": "negative"
+    },
+    {
+      "source": "fixture-board",
+      "id": "ev-0090",
+      "event": "2037-05-11T12:15:00Z",
+      "received": "2037-05-11T12:15:00Z",
+      "topic": "shipping",
+      "sentiment": "positive"
+    }
+  ],
+  "heartbeats": [
+    {
+      "source": "fixture-forum",
+      "event": "2037-05-11T12:01:00Z",
+      "received": "2037-05-11T12:01:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2037-05-11T12:02:00Z",
+      "received": "2037-05-11T12:02:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2037-05-11T12:03:00Z",
+      "received": "2037-05-11T12:03:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2037-05-11T12:04:00Z",
+      "received": "2037-05-11T12:04:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2037-05-11T12:05:00Z",
+      "received": "2037-05-11T12:05:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2037-05-11T12:06:00Z",
+      "received": "2037-05-11T12:06:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2037-05-11T12:07:00Z",
+      "received": "2037-05-11T12:07:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2037-05-11T12:08:00Z",
+      "received": "2037-05-11T12:08:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2037-05-11T12:09:00Z",
+      "received": "2037-05-11T12:09:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2037-05-11T12:10:00Z",
+      "received": "2037-05-11T12:10:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2037-05-11T12:11:00Z",
+      "received": "2037-05-11T12:11:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2037-05-11T12:12:00Z",
+      "received": "2037-05-11T12:12:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2037-05-11T12:13:00Z",
+      "received": "2037-05-11T12:13:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2037-05-11T12:14:00Z",
+      "received": "2037-05-11T12:14:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2037-05-11T12:15:00Z",
+      "received": "2037-05-11T12:15:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2037-05-11T12:16:00Z",
+      "received": "2037-05-11T12:16:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2037-05-11T12:17:00Z",
+      "received": "2037-05-11T12:17:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2037-05-11T12:18:00Z",
+      "received": "2037-05-11T12:18:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2037-05-11T12:19:00Z",
+      "received": "2037-05-11T12:19:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2037-05-11T12:20:00Z",
+      "received": "2037-05-11T12:20:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2037-05-11T12:21:00Z",
+      "received": "2037-05-11T12:21:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2037-05-11T12:22:00Z",
+      "received": "2037-05-11T12:22:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2037-05-11T12:01:00Z",
+      "received": "2037-05-11T12:01:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2037-05-11T12:02:00Z",
+      "received": "2037-05-11T12:02:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2037-05-11T12:03:00Z",
+      "received": "2037-05-11T12:03:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2037-05-11T12:04:00Z",
+      "received": "2037-05-11T12:04:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2037-05-11T12:05:00Z",
+      "received": "2037-05-11T12:05:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2037-05-11T12:06:00Z",
+      "received": "2037-05-11T12:06:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2037-05-11T12:07:00Z",
+      "received": "2037-05-11T12:07:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2037-05-11T12:08:00Z",
+      "received": "2037-05-11T12:08:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2037-05-11T12:09:00Z",
+      "received": "2037-05-11T12:09:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2037-05-11T12:10:00Z",
+      "received": "2037-05-11T12:10:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2037-05-11T12:11:00Z",
+      "received": "2037-05-11T12:11:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2037-05-11T12:12:00Z",
+      "received": "2037-05-11T12:12:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2037-05-11T12:13:00Z",
+      "received": "2037-05-11T12:13:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2037-05-11T12:21:00Z",
+      "received": "2037-05-11T12:22:00Z",
+      "state": "down"
+    }
+  ]
+}

@@ -1,0 +1,414 @@
+{
+  "posts": [
+    {
+      "source": "fixture-forum",
+      "id": "ev-0001",
+      "event": "2034-04-01T12:04:00Z",
+      "received": "2034-04-01T12:04:00Z",
+      "text": "Great shipping"
+    },
+    {
+      "source": "fixture-forum",
+      "id": "ev-0002",
+      "event": "2034-04-01T12:08:00Z",
+      "received": "2034-04-01T12:08:00Z",
+      "text": "Price is routine"
+    },
+    {
+      "source": "fixture-forum",
+      "id": "ev-0003",
+      "event": "2034-04-01T12:10:00Z",
+      "received": "2034-04-01T12:10:00Z",
+      "text": "Quality is poor"
+    },
+    {
+      "source": "fixture-forum",
+      "id": "ev-0004",
+      "event": "2034-04-01T12:11:00Z",
+      "received": "2034-04-01T12:11:00Z",
+      "text": "Tracking was helpful"
+    },
+    {
+      "source": "fixture-forum",
+      "id": "ev-0005",
+      "event": "2034-04-01T12:12:00Z",
+      "received": "2034-04-01T12:12:00Z",
+      "text": "Shipping is terrible"
+    },
+    {
+      "source": "fixture-forum",
+      "id": "ev-0006",
+      "event": "2034-04-01T12:13:00Z",
+      "received": "2034-04-01T12:13:00Z",
+      "text": "Not good shipping"
+    },
+    {
+      "source": "fixture-forum",
+      "id": "ev-0007",
+      "event": "2034-04-01T12:14:00Z",
+      "received": "2034-04-01T12:14:00Z",
+      "text": "I love shipping"
+    },
+    {
+      "source": "fixture-forum",
+      "id": "ev-0008",
+      "event": "2034-04-01T12:16:00Z",
+      "received": "2034-04-01T12:16:00Z",
+      "text": "Delivery was great"
+    },
+    {
+      "source": "fixture-forum",
+      "id": "ev-0009",
+      "event": "2034-04-01T12:19:00Z",
+      "received": "2034-04-01T12:19:00Z",
+      "text": "Courier was poor"
+    },
+    {
+      "source": "fixture-forum",
+      "id": "ev-0010",
+      "event": "2034-04-01T12:20:00Z",
+      "received": "2034-04-01T12:20:00Z",
+      "text": "Quality was good but broken"
+    },
+    {
+      "source": "fixture-forum",
+      "id": "ev-0011",
+      "event": "2034-04-01T12:20:00Z",
+      "received": "2034-04-01T12:20:00Z",
+      "text": "General conversation"
+    },
+    {
+      "source": "fixture-forum",
+      "id": "ev-0007",
+      "event": "2034-04-01T12:14:00Z",
+      "received": "2034-04-01T12:15:00Z",
+      "text": "I love shipping"
+    },
+    {
+      "source": "fixture-forum",
+      "id": "ev-0045",
+      "event": "2034-04-01T12:17:00Z",
+      "received": "2034-04-01T12:17:00Z",
+      "text": "Discount is great"
+    },
+    {
+      "source": "fixture-forum",
+      "id": "ev-0045",
+      "event": "2034-04-01T12:17:00Z",
+      "received": "2034-04-01T12:17:00Z",
+      "text": "Discount is terrible"
+    },
+    {
+      "source": "fixture-forum",
+      "id": "ev-0046",
+      "event": "2034-04-01T12:20:00Z",
+      "received": "2034-04-01T12:21:00Z",
+      "text": "Shipping was excellent"
+    },
+    {
+      "source": "fixture-forum",
+      "id": "ev-0047",
+      "event": "2034-04-01T12:21:00Z",
+      "received": "2034-04-01T12:21:00Z",
+      "text": "Shipping is good"
+    },
+    {
+      "source": "fixture-board",
+      "id": "ev-0001",
+      "event": "2034-04-01T12:02:00Z",
+      "received": "2034-04-01T12:02:00Z",
+      "text": "Shipping good"
+    },
+    {
+      "source": "fixture-board",
+      "id": "ev-0002",
+      "event": "2034-04-01T12:12:00Z",
+      "received": "2034-04-01T12:12:00Z",
+      "text": "Shipping terrible"
+    },
+    {
+      "source": "fixture-board",
+      "id": "ev-0003",
+      "event": "2034-04-01T12:13:00Z",
+      "received": "2034-04-01T12:13:00Z",
+      "text": "Shipping good"
+    },
+    {
+      "source": "fixture-board",
+      "id": "ev-0004",
+      "event": "2034-04-01T12:14:00Z",
+      "received": "2034-04-01T12:14:00Z",
+      "text": "Shipping is slow"
+    },
+    {
+      "source": "fixture-board",
+      "id": "ev-0005",
+      "event": "2034-04-01T12:15:00Z",
+      "received": "2034-04-01T12:15:00Z",
+      "text": "Delivery terrible"
+    },
+    {
+      "source": "fixture-board",
+      "id": "ev-0006",
+      "event": "2034-04-01T12:16:00Z",
+      "received": "2034-04-01T12:16:00Z",
+      "text": "Tracking update"
+    },
+    {
+      "source": "fixture-board",
+      "id": "ev-0007",
+      "event": "2034-04-01T12:17:00Z",
+      "received": "2034-04-01T12:17:00Z",
+      "text": "Price and shipping"
+    },
+    {
+      "source": "fixture-forum",
+      "id": "ev-0046",
+      "event": "2034-04-01T12:20:00Z",
+      "received": "2034-04-01T12:22:00Z",
+      "text": "Late fictional contradiction: poor quality"
+    }
+  ],
+  "heartbeats": [
+    {
+      "source": "fixture-forum",
+      "event": "2034-04-01T12:01:00Z",
+      "received": "2034-04-01T12:01:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2034-04-01T12:02:00Z",
+      "received": "2034-04-01T12:02:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2034-04-01T12:03:00Z",
+      "received": "2034-04-01T12:03:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2034-04-01T12:04:00Z",
+      "received": "2034-04-01T12:04:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2034-04-01T12:05:00Z",
+      "received": "2034-04-01T12:05:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2034-04-01T12:06:00Z",
+      "received": "2034-04-01T12:06:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2034-04-01T12:07:00Z",
+      "received": "2034-04-01T12:07:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2034-04-01T12:08:00Z",
+      "received": "2034-04-01T12:08:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2034-04-01T12:09:00Z",
+      "received": "2034-04-01T12:09:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2034-04-01T12:10:00Z",
+      "received": "2034-04-01T12:10:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2034-04-01T12:11:00Z",
+      "received": "2034-04-01T12:11:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2034-04-01T12:12:00Z",
+      "received": "2034-04-01T12:12:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2034-04-01T12:13:00Z",
+      "received": "2034-04-01T12:13:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2034-04-01T12:14:00Z",
+      "received": "2034-04-01T12:14:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2034-04-01T12:15:00Z",
+      "received": "2034-04-01T12:15:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2034-04-01T12:16:00Z",
+      "received": "2034-04-01T12:16:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2034-04-01T12:17:00Z",
+      "received": "2034-04-01T12:17:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2034-04-01T12:18:00Z",
+      "received": "2034-04-01T12:18:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2034-04-01T12:19:00Z",
+      "received": "2034-04-01T12:19:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2034-04-01T12:20:00Z",
+      "received": "2034-04-01T12:20:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2034-04-01T12:01:00Z",
+      "received": "2034-04-01T12:01:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2034-04-01T12:02:00Z",
+      "received": "2034-04-01T12:02:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2034-04-01T12:03:00Z",
+      "received": "2034-04-01T12:03:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2034-04-01T12:04:00Z",
+      "received": "2034-04-01T12:04:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2034-04-01T12:05:00Z",
+      "received": "2034-04-01T12:05:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2034-04-01T12:06:00Z",
+      "received": "2034-04-01T12:06:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2034-04-01T12:07:00Z",
+      "received": "2034-04-01T12:07:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2034-04-01T12:08:00Z",
+      "received": "2034-04-01T12:08:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2034-04-01T12:09:00Z",
+      "received": "2034-04-01T12:09:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2034-04-01T12:10:00Z",
+      "received": "2034-04-01T12:10:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2034-04-01T12:11:00Z",
+      "received": "2034-04-01T12:11:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2034-04-01T12:12:00Z",
+      "received": "2034-04-01T12:12:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2034-04-01T12:13:00Z",
+      "received": "2034-04-01T12:13:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2034-04-01T12:14:00Z",
+      "received": "2034-04-01T12:14:00Z",
+      "state": "down"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2034-04-01T12:15:00Z",
+      "received": "2034-04-01T12:15:00Z",
+      "state": "down"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2034-04-01T12:16:00Z",
+      "received": "2034-04-01T12:16:00Z",
+      "state": "down"
+    },
+    {
+      "source": "fixture-board",
+      "event": "2034-04-01T12:17:00Z",
+      "received": "2034-04-01T12:17:00Z",
+      "state": "down"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2034-04-01T12:21:00Z",
+      "received": "2034-04-01T12:22:00Z",
+      "state": "ok"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2034-04-01T12:20:00Z",
+      "received": "2034-04-01T12:22:00Z",
+      "state": "down"
+    },
+    {
+      "source": "fixture-forum",
+      "event": "2034-04-01T12:22:00Z",
+      "received": "2034-04-01T12:22:00Z",
+      "state": "ok"
+    }
+  ]
+}
