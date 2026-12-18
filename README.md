@@ -10,9 +10,7 @@ Compare listening windows while distinguishing late arrival and missing coverage
 
 **Reproduce.** With Python 3.12 and a browser, run `python3.12 -B replay_app.py --port 0` from the repository root. Load the supplied fictional receipts, change the cutoff, and review qualification before exporting the source totals. Stop with Ctrl+C. The EIA and [Federal Register](https://www.federalregister.gov/developers/documentation/api/v1/) institutional check used independently retained raw receipts not shipped here; the demo does not fetch them or score sentiment.
 
-## Visual evidence
-
-No screenshot is bundled with this review snapshot. The professional case study retains the existing labeled visual evidence.
+## Case study
 
 [Professional case study](https://app.notion.com/p/43298b9d18098125a89bc6f2c6c1124f)
 
