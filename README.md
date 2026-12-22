@@ -1,4 +1,4 @@
-# Replay Listening Dashboard
+# Listening Replay Lab
 
 Was listening actually down, or did the data arrive late? Compare the bundled fictional listening windows, keeping observed change separate from incomplete coverage.
 
@@ -12,7 +12,7 @@ Was listening actually down, or did the data arrive late? Compare the bundled fi
 
 ## Case study
 
-[Portfolio case index](https://app.notion.com/p/43d98b9d1809817ba545c5c5d28013b0)
+[Portfolio case index](https://opposite-pudding-f4d.notion.site/Will-Patel-Projects-Life-Selected-Cases-43d98b9d1809817ba545c5c5d28013b0)
 
 ## Sources and redistribution
 
