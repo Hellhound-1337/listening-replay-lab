@@ -1,6 +1,6 @@
 # Replay Listening Dashboard
 
-Compare listening windows while distinguishing late arrival and missing coverage from observed changes. Run the bundled fictional replay.
+Was listening actually down, or did the data arrive late? Compare the bundled fictional listening windows, keeping observed change separate from incomplete coverage.
 
 ## When absence is evidence and when it is a receipt problem
 
@@ -12,8 +12,8 @@ Compare listening windows while distinguishing late arrival and missing coverage
 
 ## Case study
 
-[Professional case study](https://app.notion.com/p/43298b9d18098125a89bc6f2c6c1124f)
+[Portfolio case index](https://app.notion.com/p/43d98b9d1809817ba545c5c5d28013b0)
 
 ## Sources and redistribution
 
-Private review snapshot; no public distribution license is granted here.
+Portfolio demonstration. Copyright remains with the author; no public reuse license has been granted. See source notices for third-party data.
